@@ -1,16 +1,3 @@
-"""
-Tests for CSV MCP Server
-------------------------
-We use pytest — the industry standard Python testing framework.
-
-Each function starting with `test_` is automatically discovered
-and run by pytest. If it raises no errors, the test passes.
-
-We use `tmp_path` — a pytest built-in that creates a temporary
-folder that gets deleted after tests finish. This means tests
-never pollute your real file system.
-"""
-
 import pandas as pd
 import pytest
 
