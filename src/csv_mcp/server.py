@@ -1,12 +1,3 @@
-"""
-CSV MCP Server
---------------
-An MCP server that lets AI assistants load, inspect,
-filter, and summarise CSV files using pandas.
-
-Author: Durga [your surname]
-"""
-
 import pandas as pd
 from mcp.server.fastmcp import FastMCP
 
